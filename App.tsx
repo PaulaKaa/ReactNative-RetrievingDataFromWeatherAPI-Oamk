@@ -98,7 +98,7 @@ export default function App() {
 
         <View style={styles.box}>
           <Text style={styles.weather}>Weather now</Text>
-          {loading ? (
+          {loading || locationAllowed && !location ? (
             <View>
               <Text>Getting weather</Text>
               <ActivityIndicator size="large" />
